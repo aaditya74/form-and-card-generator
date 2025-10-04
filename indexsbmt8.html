@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Form</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: #1a1a1a;
+            font-family: sans-serif;
+            color: #cccccc;
+           
+        }
+
+        .form-container {
+            width: 90%;
+            max-width: 300px;
+            padding: 20px;
+        }
+
+        form input,
+        form button {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: none;
+            outline: none;
+            font-size: 16px;
+            border-radius: 0;
+        }
+
+        form input[type="text"],
+        form input[type="number"],
+        form input[type="email"] {
+            background-color: #333333;
+            color: #cccccc;
+            box-shadow: 0 0 0 2px #555555 inset;
+        }
+        
+        /* The CSS specific to 'input[type="file"]' is removed,
+           and all inputs now share the same styling. */
+
+        ::placeholder {
+            color: #cccccc;
+            opacity: 1;
+        }
+
+        form button[type="submit"] {
+            background-color: #cccccc;
+            color: #1a1a1a;
+            font-weight: bold;
+            cursor: pointer;
+            text-transform: uppercase;
+            box-shadow: 0 0 0 2px #cccccc inset;
+        }
+        .profile{
+           width: 50px;
+           height: 50px;
+           background-color: red;
+           border-radius: 50%;
+           margin-bottom: 8px;
+           overflow: hidden;
+
+        }
+        .profile img{
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+
+
+        }
+        .card{
+        max-width: 300px;
+        color: white;
+           margin-top:40px ;
+           border-radius: 10px;
+            display: inline-block;
+            padding: 20px;
+            border:1px solid;
+
+        }
+        .card h5{
+            margin-top: 3px;
+
+
+
+        }
+        .card p {
+            font-size: 12px;
+            margin-top: 10px;
+
+
+
+
+        }
+    </style>
+</head>
+<body>
+    <div id="main" style="max-width: 300px; margin: 40px auto; padding: 20px; background: #222; border-radius: 8px;">
+        
+        <form>
+            <input type="text" placeholder="profile pic" id="profile-pic">
+            <input type="text"  placeholder="name" id="name">
+            <input type="text" placeholder="occupation" id="occupation">
+            <input type="text" placeholder="info" id="info">
+            <input type="submit" value="Submit">  
+
+        </form>
+        
+        
+    </div>
+
+    <script src="scipt8sbmt.js"></script>
+</body>
+</html>
